@@ -1,5 +1,9 @@
 # Introduction
-The aim of our project is to enhance University of Queensland design students' experience with team collboartion in classes. In our preliminary research, it was evident that team collaboration is critical and often times not done well. Teams in all aspects of life struggle to collaborate successfully and we chose to focus on University of Queensland students as we have a close and personal understanding of the difficulties with collaborating in this environment. 
+Welcome to the project wiki for Zook, a social and mobile computing design project developed by Team 28 for DECO3500 at The University of Queensland.
 
-The digital whiteboard aims to improve collaboration by encouraging fun and connected experiences. With the inclusion of physical figurines to log into the board, we hope to encourage a positive experience which aids in the connection between team members and the collaboration. The board not only encourages team members to share their thoughts and ideas, but also interact with each other in a constructive way. 
+Zook explores how physical interaction and digital technology can work together to support more engaging, inclusive and continuous collaboration between university students. Our project focuses on students completing group assessments in UQ classrooms, where collaboration often moves between face-to-face discussion, physical materials and separate digital tools.
 
+This wiki documents our design journey, from initial research and concept development through to workshops, iterative prototyping, user evaluation and our working figurine-based application.
+
+# Wiki navigation
+Follow the pages below to explore our project and the reasoning behind our design decisions.
