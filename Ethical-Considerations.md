@@ -1,4 +1,4 @@
-This page assess the ethical risks/implications of the project, using ethics frameworks to unpack the thought processes that occurred in reaching our outcome.
+This page assess's the ethical risks/implications of the project, using ethics frameworks to unpack the thought processes that occurred in reaching our outcome.
 
 # Loke & Matthews, 2020
 
