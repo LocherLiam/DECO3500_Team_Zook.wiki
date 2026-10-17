@@ -3,5 +3,5 @@ Welcome to the project wiki for Zook, a social and mobile computing design proje
 
 Zook explores how physical interaction and digital technology can work together to support more engaging, inclusive and continuous collaboration between university students. Our project focuses on students completing group assessments in UQ classrooms, where collaboration often moves between face-to-face discussion, physical materials and separate digital tools.
 
-This wiki documents our design journey, from initial research and concept development through to workshops, iterative prototyping, user evaluation and our working figurine-based application.
+This wiki documents our design journey, from initial research, interviews and concept development through to workshops, iterative prototyping and our working figurine-based application.
 
