@@ -4,12 +4,15 @@ This page assess's the ethical risks/implications of the project, using ethics f
 
 Loke and Matthew, as one ethical framework, emphasise the importance of developing ethical awareness throughout the design process and questioning the values and assumptions embedded in technology. Their work encourages designers to look beyond whether a system functions as intended and consider what it communicates, whose interests it serves and what consequences may emerge from its use.
 
+### Context
 For Zook, this means that we had to critically examine the assumption that a shared digital workspace and physical figurines will necessarily improve collaboration. While the design aims to make contributions more visible and encourage engagement, these same features could create unintended social pressures.
 
+### Examples
 For example, if each figurine is associated with an individual student, the system could make participation more visible in ways that encourage accountability but also create embarrassment or pressure. Students who contribute less verbally, prefer to reflect before sharing ideas or have different communication needs could be perceived as less engaged, even when they are contributing meaningfully. Perception verses reality. 
 
 Similarly, making collaboration playful does not guarantee that work will be distributed fairly. A student who dominates the shared workspace could still control the direction of the task, while other participants may have limited influence over decisions. Making it look like collaboration is occurring, while creating the same issues we are trying to support against. 
 
+### Team Responsibility
 It highlights the importance of evaluating the social consequences of the interaction model, rather than treating engagement or visible participation as automatic indicators of successful collaboration. 
 
 # Ethical Disclaimer canvas 
