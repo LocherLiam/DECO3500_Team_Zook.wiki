@@ -5,5 +5,3 @@ Zook explores how physical interaction and digital technology can work together 
 
 This wiki documents our design journey, from initial research and concept development through to workshops, iterative prototyping, user evaluation and our working figurine-based application.
 
-# Wiki navigation
-Follow the pages below to explore our project and the reasoning behind our design decisions.
