@@ -1,4 +1,4 @@
 # Exhibit Poster
-<img width="1587" height="2245" alt="Deco3500 Poster" src="https://github.com/user-attachments/assets/5ba64601-ff85-4254-b904-6bf50c580314" />
+<img width="1200" height="1698" alt="Deco3500 Poster" src="https://github.com/user-attachments/assets/6b0a22f7-d823-47d3-bd01-63cca5be9b84" />
 
 # Prototype Images
