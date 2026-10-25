@@ -16,5 +16,40 @@ Our intended experience isn't just people independently using their own screens 
 # 4. Process
 **How you tackled it, with images/captions, evolution of ideas, limitations, relevant theory**
 
+**Interviews, research findings, early concepts**
+
+Each member of our group conducted interviews and three themes emerged. First, students regularly move between in-person discussion and digital tools, meaning collaboration does not stop when the classroom session finishes. Second, students value fair contribution and accountability. They want to feel included and heard while also understanding what their teammates are contributing. Lastly students want to know what the rest of the team is doing so they can reduce confusion, duplicated work and unequal workload.
+
+We also found varied confidence with digital collaboration tools, meaning Zook needs to be understandable without assuming every user is comfortable with a complex digital system. If one person controlling a shared device is already a problem, creating another shared digital whiteboard would not necessarily change that behaviour. This pushed us toward the idea of providing individual identity and control within the shared space. We didn't want the solution to just become everyone working separately on their own laptops, because that would remove a lot of the social qualities of standing around a shared physical workspace.
+
+One of our questions became, how much individual control can we introduce while still maintaining group awareness, discussion and shared responsibility? This led us towards Zook's combination of one shared digital surface with multiple individually identified users. We then began exploring how users might join that workspace and rather than a traditional login screen, we became interested in physical tokens because they could make identity visible within the shared environment. This eventually developed into the figurine idea. We thought that giving each participant a physical object could provide a clear connection between the person and their digital identity. We were also interested in whether its playful qualities could help create conversation or make interaction feel less formal.
+
+**Workshop 1 & 2, differences in each**
+
+After our interviews we moved on from what people said about collaboration to observing how people actually interacted during collaborative activities. We ran two workshops, and an important part of these workshops was to explore the role of the physical figurines.
+
+In our first workshop, we asked participants on a piece of butcher paper to collaboratively create a book cover and story. We introduced the figurines as physical representations of each participant. However, it quickly became clear that the participants mainly treated the figurines as characters or objects within the story they were creating. While not our original thought, it was very useful as it challenged our assumption that the figurines would naturally be understood as representations of the user and as a connection between the physical and the digital space. From this, we realised that having a physical figurine present didn't naturally create this association and we could not assume that a person would automatically understand or want it to represent them. 
+
+For our second workshop we changed the way the figurines were used. Participants were asked to draw and describe their dream car collaboratively, but this time they had to hold the figurine if they wanted to contribute to the page. The purpose of this change was to create a stronger connection between the participant and the figurine. Rather than the figurine just being a part of the activity we wanted to explore whether holding it would make them feel more connected to it. We noticed participants sometimes forgot to pick it up, and teammates had to occasionally remind each other to hold their characters. One participant also found it easier to place the figurine onto the page with one hand and write with the other. This suggested that continuously holding or moving the figurine may not be a natural or convenient interaction. The figurine may work better if it could be placed nearby and remain associated with them without requiring constant physical handling. 
+
+The main behaviour we saw across nearly all participants was that when they did hold the figurines, they often interacted with them, analysed them or played with them and seemed to become more engaged with the task; they did inspire engagement, but we still had to figure out how this could be pushed towards greater engagement between team mates.
+
+Across both workshops, we could clearly see that people were interested in the figurines and naturally wanted to interact with them. However, the way that they were currently incorporated into the activities was too inconvenient and required too much conscious effort, which meant that this interest did not always translate into meaningful or consistent use.  This led us towards the idea that the character can be placed directly within the digital space itself and act as a persistent representation of the user, where it can be moved and interacted with, rather than something that must be constantly held.
+
+Initially, we considered implementing UQ ID cards to login to the digital workspace. However, we realised that the interaction needed to feel more playful and engaging to promote deeper bonds and better collaboration. This influenced the development of our prototype where we introduced figurines, and after analysing the workshops, determined to add interactions between the figurines themselves as well. Rather than the figurines only acting as individual representations of each user they could now respond to and interact with one another, and thus, should inspire participants to do the same with their teammates.
+
+**Initial prototype**
+
+The initial prototype consisted of a cardboard ‘table’ to represent the digital workspace and Skylander figurines as the users’ avatars. Users were given cardboard cutouts to represent the toolkit where they can access a pen, eraser, and export button. Furthermore, we implemented the Wizard of Oz prototyping method, where an observer transfers all physically completed work onto a digital notepad that the users can then access.
+
+**Current prototype**
+
+We have developed a barebones functional prototype with multi-touch sensors, figure detection and page editing, allowing the user to experience and comment on the digital aspect of the prototype. We will then test the prototype with target users in a context specific environment (a group task in a UQ classroom) to determine what further changes would need to be implemented in future.
+
+**Future directions**
+
+We want to refine the interaction based on evidence to make the relationship between physical figurines and digital tools more intuitive, purposeful and reliable. We want to further strengthen collaboration and support shared awareness and balanced participation without sacrificing individual autonomy.
+Finally, we aim to validate the real-world impact of implementation by testing Zook across longer collaborative sessions to evaluate sustained engagement, accessibility and continuity beyond the classroom.
+
 # 5. Who did what
 Everyone conducted 1-2 interviews and as a group we synthesised our understanding of the feedback and the problem space. Then 2 workshops were conducted by Isidora Skrlin, Liam Locher and Kelly Shea to test user interaction methods. Then, Sophie Spencer, Liam Locher and Kelly Shea developed low- and mid-fidelity prototypes. Liam Locher followed up by designing a high fidelity prototype, while the rest of the team worked on the GitHub and Wiki documentation, as well as the final poster and pitch.
