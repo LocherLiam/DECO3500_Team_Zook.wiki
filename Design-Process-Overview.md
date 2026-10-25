@@ -5,7 +5,7 @@ https://canva.link/ipq4n74wwrrkof8
 https://github.com/LocherLiam/DECO3500_Team_Zook/tree/main/Prototype
 
 # 3. Summary - the problem/opportunity & how you addressed it
-
+Zook explores how physical interaction and digital technology can work together to support more engaging, inclusive and continuous collaboration between university students. Our project focuses on students completing group assessments in UQ classrooms, where collaboration often moves between face-to-face discussion, physical materials and separate digital tools.
 
 # 4. Process - how you tackled it, with images/captions, evolution of ideas, limitations, relevant theory
 
