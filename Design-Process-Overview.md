@@ -16,6 +16,15 @@ Our intended experience isn't just people independently using their own screens 
 # 4. Process
 **How you tackled it, with images/captions, evolution of ideas, limitations, relevant theory**
 
+**Initial Concepts**
+We explored two initial concepts:
+
+Tap In: A physical focal object through which students could quickly establish a shared team workspace, initially envisioned around student ID cards.
+
+Zook It: An interactive tabletop workspace inspired by butcher's paper, shared whiteboards and digital collaboration tools such as Miro.
+
+These concepts helped us explore how physical classroom interactions could connect with digital collaboration.
+
 **Interviews, research findings, early concepts**
 
 Each member of our group conducted interviews and three themes emerged. First, students regularly move between in-person discussion and digital tools, meaning collaboration does not stop when the classroom session finishes. Second, students value fair contribution and accountability. They want to feel included and heard while also understanding what their teammates are contributing. Lastly students want to know what the rest of the team is doing so they can reduce confusion, duplicated work and unequal workload.
