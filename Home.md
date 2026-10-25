@@ -5,3 +5,4 @@ Zook explores how physical interaction and digital technology can work together 
 
 This wiki documents our design journey, from initial research, interviews and concept development through to workshops, iterative prototyping and our working figurine-based application.
 
+[Poster and Prototype Images](https://github.com/LocherLiam/DECO3500_Team_Zook/wiki/Exhibit-Poster-and-Prototype-Images)
