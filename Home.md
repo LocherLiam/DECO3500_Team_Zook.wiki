@@ -5,4 +5,9 @@ Zook explores how physical interaction and digital technology can work together 
 
 This wiki documents our design journey, from initial research, interviews and concept development through to workshops, iterative prototyping and our working figurine-based application.
 
-[Poster and Prototype Images](https://github.com/LocherLiam/DECO3500_Team_Zook/wiki/Exhibit-Poster-and-Prototype-Images)
+Sophie Spencer 48041199
+<img width="133" height="50" alt="Sophie Signature" src="https://github.com/user-attachments/assets/61e33ffa-fb3f-4400-8c44-baec0fc71a7d" />
+
+
+## GitHub URL
+https://github.com/LocherLiam/DECO3500_Team_Zook.git 
