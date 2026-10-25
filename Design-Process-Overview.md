@@ -2,7 +2,7 @@
 https://canva.link/ipq4n74wwrrkof8
 
 # Link to prototype & deploy/login instructions
-
+https://github.com/LocherLiam/DECO3500_Team_Zook/tree/main/Prototype
 
 # Summary - the problem/opportunity & how you addressed it
 
