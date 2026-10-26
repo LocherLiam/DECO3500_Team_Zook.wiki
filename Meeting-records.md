@@ -1,4 +1,4 @@
-# Phase 1
+# Phase 1 - Design Proposal (w4-5)
 
 **State**
 
@@ -9,7 +9,7 @@
 **Next Steps**
 
 
-# Phase 2
+# Phase 2 - Interviews (w6-7)
 
 **State**
 
@@ -21,7 +21,7 @@
 
 
 
-# Phase 3
+# Phase 3 - Workshops (w7-8)
 
 **State**
 
@@ -32,7 +32,7 @@
 **Next Steps**
 
 
-# Phase 4
+# Phase 4 - Stand-up (w8-9)
 
 **State**
 
@@ -42,3 +42,12 @@
 
 **Next Steps**
 
+# Phase 5 - Demo (w10-12)
+
+**State**
+
+
+**Outcomes**
+
+
+**Next Steps**
