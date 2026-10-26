@@ -8,8 +8,9 @@ This wiki documents our design journey, from initial research, interviews and co
 Sophie Spencer 48041199
 <img width="133" height="50" alt="Sophie Signature" src="https://github.com/user-attachments/assets/61e33ffa-fb3f-4400-8c44-baec0fc71a7d" />
 Hannah Thaesler 46412610
-<img width="309" height="207" alt="Hannah Signature" src="https://github.com/user-attachments/assets/3e23ee51-9b6e-4e8e-bdfc-4a7f68265b2c" />
-
+<img width="133" height="50" alt="Hannah Signature" src="https://github.com/user-attachments/assets/3e23ee51-9b6e-4e8e-bdfc-4a7f68265b2c" />
+Kelly Shea 47558793
+<img width="133" height="50" alt="Kelly Signature" src="https://github.com/user-attachments/assets/efbe402a-2351-45b6-a3cb-c414eba77524" />
 
 ## GitHub URL
 https://github.com/LocherLiam/DECO3500_Team_Zook.git 
